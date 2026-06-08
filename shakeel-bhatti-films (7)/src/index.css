@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Cinzel", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Base style resets and customizations for premium cinematic appearance */
+html {
+  scroll-behavior: smooth;
+  background-color: #000000;
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: #000000;
+  overflow-x: hidden;
+}
+
+/* Custom golden gradient mask and shadows */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 50%, #b45309 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #f59e0b 0%, #b45309 100%);
+}
+
+.gold-glow {
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+.obsidian-panel {
+  background: linear-gradient(145deg, #121212 0%, #080808 100%);
+  border: 1px solid #222;
+}
+
+.amber-gradient {
+  background: linear-gradient(to right, #D4AF37, #FFD700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-shadow {
+  box-shadow: 0 4px 20px -2px rgba(212, 175, 55, 0.15);
+}
+
+.gold-shadow-hover:hover {
+  box-shadow: 0 10px 30px -4px rgba(212, 175, 55, 0.35);
+  transform: translateY(-2px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ef4444; /* red-500 equivalent */
+  background: linear-gradient(180deg, #d97706, #78350f);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b;
+}
+
+/* Cinematic film grain effect option */
+.film-grain {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.015'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 99;
+}
+
+/* Beautiful Colorful Cinematic Gradients & Glowing Accents */
+.cinematic-glow-orange {
+  background: radial-gradient(circle, rgba(249, 115, 22, 0.15) 0%, transparent 60%);
+}
+.cinematic-glow-teal {
+  background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, transparent 60%);
+}
+.cinematic-glow-magenta {
+  background: radial-gradient(circle, rgba(217, 70, 239, 0.18) 0%, transparent 60%);
+}
+
+.text-gradient-teal-orange {
+  background: linear-gradient(135deg, #14b8a6 0%, #f97316 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-border-gold {
+  position: relative;
+}
+.gradient-border-gold::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(to right, #D4AF37, #f97316, #14b8a6);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.colorful-card-bronze {
+  background: linear-gradient(145deg, #180c05 0%, #030100 100%);
+  border: 1px solid rgba(249, 115, 22, 0.2);
+}
+.colorful-card-silver {
+  background: linear-gradient(145deg, #07111e 0%, #010408 100%);
+  border: 1px solid rgba(14, 165, 233, 0.25);
+}
+.colorful-card-gold {
+  background: linear-gradient(145deg, #1e1302 0%, #030200 100%);
+  border: 1px solid rgba(234, 179, 8, 0.35);
+}
+.colorful-card-diamond {
+  background: linear-gradient(145deg, #190526 0%, #04010a 100%);
+  border: 1px solid rgba(168, 85, 247, 0.4);
+}
+
+.glow-bronze:hover {
+  box-shadow: 0 10px 40px -10px rgba(249, 115, 22, 0.3);
+}
+.glow-silver:hover {
+  box-shadow: 0 10px 40px -10px rgba(14, 165, 233, 0.3);
+}
+.glow-gold:hover {
+  box-shadow: 0 10px 40px -10px rgba(234, 179, 8, 0.4);
+}
+.glow-diamond:hover {
+  box-shadow: 0 10px 40px -10px rgba(168, 85, 247, 0.4);
+}
+
+/* Custom laser shimmer keyframes for immersive price-card text flare effects */
+@keyframes shimmerAnim {
+  0% {
+    left: -150%;
+  }
+  50% {
+    left: 150%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+.animate-shimmer {
+  position: absolute;
+  animation: shimmerAnim 3s infinite ease-in-out;
+}
+

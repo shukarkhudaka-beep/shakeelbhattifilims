@@ -1,0 +1,6 @@
+{
+  "name": "Shakeel Bhatti Films",
+  "description": "Premium cinematic portfolio and backend administration portal for Shakeel Bhatti Films based in Hyderabad, Sindh, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
